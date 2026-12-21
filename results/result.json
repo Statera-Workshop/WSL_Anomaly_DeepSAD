@@ -1,0 +1,17 @@
+{
+ "name": "wsl_deep_sad",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.9557,
+ "chance": 0.5,
+ "first10_loss": 0.34416,
+ "last10_loss": 0.01769,
+ "gpu_h": 0.012,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-22 07:32",
+ "notes": "Deep SAD (Ruff et al. 2020): bias-free CNN, centre = initial mean, unlabelled ||phi - c||^2, labelled anomalies eta / ||phi - c||^2 (eta 1); unlabelled 7581 (148 contaminating letters), 10 labelled anomalies; 4000 steps; seed 777"
+}
